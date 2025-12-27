@@ -11,7 +11,7 @@ Chrome extension that automatically adds `-ai` to every Google search to filter 
 
 ## How it works
 
-The extension intercepts all Google searches and automatically adds `-ai` to the search query. This helps exclude pages that contain "ai" in the text from the results.
+The extension intercepts all Google searches and automatically adds `-ai` to the search query. This helps exclude pages that contain "ai" in the text from the results, and obviosly, that annoying Google AI Overview
 
 ## Files
 
